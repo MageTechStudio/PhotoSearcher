@@ -21,9 +21,12 @@
                             </video>
                         </div>  
                         
-                        <img class="iphoneScreen hidden" src="" alt="">
-
-                        {% include screencontent.html %}
+                        {% if site.app_screenshot %}
+                            <img class="iphoneScreen" src="{{ site.app_screenshot | relative_url }}" alt="{{ site.app_screenshot_alt | escape }}">
+                        {% else %}
+                            <img class="iphoneScreen hidden" src="" alt="">
+                            {% include screencontent.html %}
+                        {% endif %}
 
                     </div>
                     <div class="appInfo">
@@ -50,11 +53,17 @@
                                 {{ site.app_description }}
                             </p>
                         </div>
+                        {% if site.release_version and site.release_summary %}
+                            <section class="releasePreview" aria-labelledby="release-status">
+                                <h2 id="release-status" data-release-version="{{ site.release_version | escape }}">Coming in {{ site.release_version }}</h2>
+                                <p>{{ site.release_summary | escape }}</p>
+                            </section>
+                        {% endif %}
                         <div class="downloadButtonsContainer">
                             {% if site.playstore_link %}
                                 <a class="playStoreLink" href="{{site.playstore_link}}"><img class="playStore" src="assets/playstore.png"></a>
                             {% endif %}
-                            <a class="appStoreLink" href="{{site.appstore_link}}"><img class="appStore" src="assets/appstore.png"></a>
+                            <a class="appStoreLink" href="{{site.appstore_link}}"><img class="appStore" src="{{ 'assets/appstore.png' | relative_url }}" alt="Download on the App Store"></a>
                         </div>
                     </div>
                     {% include features.html %}
