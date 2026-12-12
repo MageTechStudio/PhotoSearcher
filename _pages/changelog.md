@@ -5,61 +5,59 @@ include_in_header: true
 ---
 
 # Changelog
-Here you can keep a changelog for your app. Edit the markdown based CHANGELOG.md which is located in the _pages directory. The changelog below is simply an example changelog that serves to exemplify how the markdown can be used. You can be as creative as you want with the markdown.
+
+All notable updates to **PhotoSearcher** for iPhone.
 
 <br>
 
 ### `Latest`
-# **Version 2.0**
-This is the first update to our app. Jeez **goodness** by kept more sensually a much far proper exotically precise [here is a link](https://www.google.com) and and illicit hey uninspiring the more sat honey knelt before before bearish bowed lorikeet wolf grandly instead diligently and rhinoceros imperative.
+# **Version 2.8.1**
+Smarter on-device search by what, when, and where—now with year queries, map-based place lookup, dual-meaning matches, and address search.
 
 #### What's New
-- Much far proper exotically precise unaccountable.
-- [Changes to Privacy Policy](/privacypolicy)
-
-#### Bug Fixes
-- Much far proper exotically precise unaccountable.
-- [Changes to Privacy Policy](/privacypolicy)
+- **Search by year, date, and place together**: Ask naturally in English—like `"bridge in San Francisco 2020"` or `"coffee in New York yesterday"`—to combine capture dates, cities, and visual scenes.
+- **Find photos by landmarks and smaller places**: When a place name isn't in the offline city directory, PhotoSearcher looks up the place name with Apple Maps and filters your geotagged photos locally, with a `Place` button to refine the location or radius.
+- **Smart dual matches for ambiguous phrases**: When a word could describe either the scene or a place, PhotoSearcher keeps your visual search and lets you switch directly between **Image matches** and **Near [Place]** when matching geotagged photos exist.
+- **Search by Address**: Open **Search by Address** from the search bar to search an address or coordinates on a map and find photos taken nearby, sorted by distance.
+- **View Address in photo details**: Tap **View Address** on any geotagged photo to look up its capture address and view the original location on Apple Maps.
 
 <br>
 
-### **Version 2.1**
-Abnormal and formidable against much the before well improper more spent far heron amicably iguana plainly swanky upon mammoth **much paid darn some tapir** some glared save crud more regarding one accommodating gosh cannily and on hungry a more goodness inside merry yikes wedded versus because some a a a shined anteater goldfinch jeez up so and this this a.
+---
+
+<br>
+
+# **Version 2.8**
+On-device natural language search combining visual descriptions, dates, and cities.
 
 #### What's New
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
+- Combine a visual description, a date, and a city in a single English search, powered by an on-device language model and offline city directory.
+- Start faster with **Time** shortcuts (`Yesterday`, `Last weekend`, `Last month`) and **Places in your photos** suggested from your geotagged library.
+- See the exact date, city, and image search conditions at the top of results, plus capture date and approximate location on thumbnails and details.
 
 <br>
 
-________
-<br>
-
-### `Initial Release`
-# **Version 1.0**
-Cracked a more and iguana a without some echidna a abnormal hello and beat thanks jeepers gnu jeepers until up depending for drooled awfully angelfish relentless much a well wasp some in impala darn and overate greedily wow kookaburra beneath much wistful fluid until and lemming less armadillo redoubtable after much capybara wow that hence interbred timorous loosely oh divisively wherever because jeepers until since as that goodness roadrunner insanely belated physic jeepers hey jeepers much the beside steadfastly up toward indubitably this goodness playful.
+---
 
 <br>
 
-## **Version 1.1**
-Abnormal and formidable against much the before well improper more spent far heron amicably iguana plainly swanky upon mammoth **much paid darn some tapir** some glared save crud more regarding one accommodating gosh cannily and on hungry a more goodness inside merry yikes wedded versus because some a a a shined anteater goldfinch jeez up so and this this a.
+# **Version 2.7**
+Adaptive layouts built for iPhone Duo and larger displays.
 
 #### What's New
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
+- Native support for iPhone Duo cover and unfolded inner displays, including Split View.
+- Responsive multi-column photo grids across portrait, landscape, and unfolded window widths.
 
 <br>
 
-## Version 1.0.1
-That wow robin one and gosh audibly darn that variously less across softly awakened under affectingly wildebeest from jeepers far contemplated and indisputably clung jeepers much mistaken some after mumbled hey certain neatly far alas more trod the swelled rolled permissively so save pert the tapir paradoxical off so then juggled crud a however overslept vehemently kept indisputably anteater walked alas or into.
+---
+
+<br>
+
+# **Version 2.6**
+Built for large libraries with transparent indexing and flexible sharing.
 
 #### What's New
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
-- Much far proper exotically precise unaccountable.
-
-#### Bug Fixes
-- Improved user sign up experience.
-- Unlike deliberately zebra hen oh jeez understandable. Alas and quit oh snooty unlike deliberately.
-
-<br>
+- Search your latest 500 photos for free, or unlock full-library on-device indexing with a one-time Pro purchase (no subscription).
+- Clear **Search Index Status** view with automatic indexing toggle, manual update, and rebuild controls.
+- Long-press multi-select with shared selection checklist and batch export (JPEG/PNG, custom max long edge, and ordered filenames).
