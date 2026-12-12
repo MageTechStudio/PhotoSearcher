@@ -325,6 +325,24 @@ nav > ul li a:active {
 	color: $app-description-color;
 }
 
+.releasePreview {
+	width: 100%;
+	max-width: 58rem;
+	margin-top: 24px;
+	padding: 14px 18px;
+	color: $app-description-color;
+	background: rgba(0, 0, 0, 0.18);
+	border: 1px solid rgba(255, 255, 255, 0.24);
+	border-radius: 14px;
+	font-size: 1.6rem;
+	line-height: 1.5;
+}
+
+.releasePreview h2 {
+	margin: 0 0 4px;
+	font-size: 1.8rem;
+}
+
 @media only screen and (max-width: 992px) {
 
 	.appDescription {

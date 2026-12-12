@@ -1,52 +1,66 @@
 #page title
-page_title                                :                                           # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+page_title                                : PhotoSearcher – On-Device Photo Search
 
 # App Info
 ios_app_id                                : 6450878015                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
 ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
 
-appstore_link                             :                                           # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
+appstore_link                             : https://apps.apple.com/app/id6450878015
 playstore_link                            :                                           # Enter Google Play Store URL.
-# presskit_download_link                    : https://emilbaehr.com                                          # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file). 
-                                                                                      # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
 
 app_icon                                  : # assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
+app_name                                  : PhotoSearcher
 app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Search your local photo library using natural language.
+app_description                           : Find the photo you remember. Ask by what, when, and where—like “bridge in San Francisco 2020” or “coffee in New York yesterday”—right on your iPhone.
+app_screenshot                            : assets/screenshot/search-bridge-sf-2020.jpg
+app_screenshot_alt                        : PhotoSearcher 2.8.1 results for bridge in San Francisco 2020, showing matching Golden Gate and Bay Bridge photos labeled with capture date and Near San Francisco.
+release_version                           : "2.8.1"
+release_summary                           : Search by exact year, city, landmark, or street address—try “bridge in San Francisco 2020” or “coffee in New York yesterday”—and switch between visual and place matches for ambiguous words.
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
 
 
 # Information About Yourself
-your_name                                 : Mage Tech                                
-your_link                                 : https://emilbaehr.com                     
-your_city                                 : San Jose                               
+your_name                                 : Mage Tech
+your_link                                 : https://magestudio7.wordpress.com/photo-searcher/
+your_city                                 : San Jose
 email_address                             : magetechstudio@gmail.com
-facebook_username                         :                                           
+facebook_username                         :
 instagram_username                        : mage_tech_studio
 twitter_username                          : Mage894216
 github_username                           : MageTechStudio
 youtube_username                          :
-mastodon_link                             : 
+mastodon_link                             :
 
 
 
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
-  - title                                 : Natural Language Photo Search
-    description                           : Enter keywords of your interest, such as "sunset beach" or "cute kitten", and PhotoSearcher will present you with a series of beautiful Photos related.
-    fontawesome_icon_name                 : magic
-    
-  - title                                 : Search for Similar Photos
-    description                           : Select an photo, and PhotoSearcher will find images with similar styles, making your visual exploration more diverse and colorful.
-    fontawesome_icon_name                 : venus-double
+  - title                                 : Ask by what, when & where
+    description                           : Combine scenes, exact years, relative dates, and cities in one English search—like “bridge in San Francisco 2020” or “coffee in New York yesterday”.
+    fontawesome_icon_name                 : search
 
-  - title                                 : # New Feature Title
-    description                           : # New Feature Description
-    fontawesome_icon_name                 : # Enter Font Awesome icon name (e.g. star). Find icons on fontawesome.com/icons.
+  - title                                 : Search any place or address
+    description                           : Use Search by Address to pick a street or map pin for nearby shots, or name landmarks outside the offline city list and adjust the radius anytime.
+    fontawesome_icon_name                 : map-marker-alt
+
+  - title                                 : Smart dual matches
+    description                           : When a word could describe either the scene or a place, PhotoSearcher keeps your visual results and lets you toggle to location matches in one tap.
+    fontawesome_icon_name                 : exchange-alt
+
+  - title                                 : Find similar photos
+    description                           : Start with any photo in your library—or take a photo with your camera—to find visually similar shots in seconds.
+    fontawesome_icon_name                 : images
+
+  - title                                 : Private, on your iPhone
+    description                           : Photo indexing, visual matching, and GPS filtering run locally on your iPhone. Search your latest 500 photos free, or unlock your full library once—no subscription.
+    fontawesome_icon_name                 : lock
+
+  - title                                 : Made for iPhone Duo
+    description                           : Browse, filter by time, save searches, and batch-export selected photos across cover and unfolded iPhone Duo displays.
+    fontawesome_icon_name                 : tablet-alt
 
 
 
@@ -79,7 +93,6 @@ social_icons_foreground_color             : "#666666"
 social_icons_background_color             : "#e6e6e6"
 
 footer_text_color                         : "#666666"
-
 
 
 
